@@ -1,15 +1,15 @@
 package org.example.eliestoree.model;
 
-
 import jakarta.persistence.*;
 
 @Entity
 public class Product {
-    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private String name;
-    @Column(length = 1000)
-    private String description;
     private double price;
     private int stock;
 
@@ -17,5 +17,49 @@ public class Product {
     @JoinColumn(name = "category_id")
     private Category category;
 
-    // getters/setters...
+    public Product() {}
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    // ✅ REQUIRED
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    // ❗ REQUIRED
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    public int getStock() {
+        return stock;
+    }
+
+    // ❗ REQUIRED
+    public void setStock(int stock) {
+        this.stock = stock;
+    }
+
+    public Category getCategory() {
+        return category;
+    }
+
+    // ❗ REQUIRED
+    public void setCategory(Category category) {
+        this.category = category;
+    }
 }

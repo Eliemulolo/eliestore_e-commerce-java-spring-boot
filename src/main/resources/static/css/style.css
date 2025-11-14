@@ -1,0 +1,137 @@
+/* Fonts & global style */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+}
+
+/* HEADER */
+.main-header {
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+}
+
+.logo {
+    font-weight: 600;
+    color: #222;
+}
+
+.nav-menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+.nav-menu a:hover {
+    color: #111;
+}
+
+.header-icons i {
+    font-size: 20px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('/img/hero.jpg') center/cover no-repeat;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 90px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #111;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* SECTION TITLES */
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* CATEGORY CARDS */
+.category-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.category-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    padding: 15px;
+    font-size: 20px;
+}
+
+/* PRODUCT CARDS */
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .price {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #2a2a2a;
+}
+
+.btn-add {
+    margin-top: 10px;
+    background: #111;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background: #333;
+}
+
+/* FOOTER */
+.main-footer {
+    margin-top: 60px;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
